@@ -17,8 +17,8 @@ public class ModBlockTagProvider extends AbstractTagProvider<Block> {
 
     @Override
     public void addTags(HolderLookup.Provider registries) {
-        addCommonTagEntries(this.tag(ModRegistry.PASSES_CLICKS_THROUGH_BLOCK_TAG));
-        this.tag(ModRegistry.REQUIRES_DIRECT_CLICKS_BLOCK_TAG);
+        addCommonTagEntries(this.add(ModRegistry.PASSES_CLICKS_THROUGH_BLOCK_TAG));
+        this.add(ModRegistry.REQUIRES_DIRECT_CLICKS_BLOCK_TAG);
     }
 
     public static AbstractTagAppender<Block> addCommonTagEntries(AbstractTagAppender<Block> tagAppender) {

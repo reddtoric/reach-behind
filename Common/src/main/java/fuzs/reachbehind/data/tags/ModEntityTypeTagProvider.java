@@ -16,7 +16,7 @@ public class ModEntityTypeTagProvider extends AbstractTagProvider<EntityType<?>>
 
     @Override
     public void addTags(HolderLookup.Provider registries) {
-        addCommonTagEntries(this.tag(ModRegistry.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG));
+        addCommonTagEntries(this.add(ModRegistry.PASSES_CLICKS_THROUGH_ENTITY_TYPE_TAG));
     }
 
     public static AbstractTagAppender<EntityType<?>> addCommonTagEntries(AbstractTagAppender<EntityType<?>> tagAppender) {

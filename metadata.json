@@ -3,7 +3,7 @@
         "id": "reachbehind",
         "group": "fuzs.reachbehind",
         "name": "Reach Behind",
-        "version": "21.11.0",
+        "version": "21.1.0-port",
         "authors": [
             "Fuzs"
         ],
@@ -29,8 +29,7 @@
             "name": "puzzleslib",
             "type": "required",
             "platforms": [
-                "fabric",
-                "neoforge"
+                "fabric"
             ]
         }
     ],
@@ -55,7 +54,6 @@
         "server": "optional"
     },
     "platforms": [
-        "fabric",
-        "neoforge"
+        "fabric"
     ]
 }
